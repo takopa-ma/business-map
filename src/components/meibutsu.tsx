@@ -1,5 +1,5 @@
-import meibutu from '../data/meibutu.json';
-import cityMeibutu from '../data/cityMeibutu.json';
+import meibutu from '../data/Meibutu.json';
+import cityMeibutu from '../data/CityMeibutu.json';
 import { useEffect, useState } from 'react';
 
 type LatLngProps = {
