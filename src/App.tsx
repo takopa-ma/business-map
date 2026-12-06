@@ -5,8 +5,8 @@ import MapMap from './components/MapMap';
 import Meibutsu from './components/meibutsu';
 const mycafe: MyLab = {
   name: '拠点',
-  lat: 36.6513,
-  lng: 138.1809,
+  lat: 35.2785,
+  lng: 139.6701,
 };
 const visits: Visit[] = [
   {
