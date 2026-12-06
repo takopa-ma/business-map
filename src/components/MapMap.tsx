@@ -7,6 +7,10 @@ const caricon = divIcon({
   html: '<span class="text-2xl">🚙</span>',
   className: '',
 });
+const homeicon = divIcon({
+  html: '<span class="text-2xl">🏠</span>',
+  className: '',
+});
 
 type Housprops = {
   hous: MyLab;
@@ -39,11 +43,12 @@ const MapMap = ({ hous, visits, onDelete, onEdit, onSet }: Housprops) => {
         zoom={9}
         className="h-200 w-full border-5 "
       >
-        <Marker position={[hous.lat, hous.lng]} icon={caricon}>
+        <Marker position={[hous.lat, hous.lng]} icon={homeicon}>
           <Popup>{hous.name}</Popup>
         </Marker>
         {visits.map((visit) => (
           <Marker
+            icon={caricon}
             key={visit.id}
             position={[visit.lat, visit.lng]}
             eventHandlers={{
