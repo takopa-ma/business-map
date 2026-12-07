@@ -65,9 +65,6 @@ const Meibutsu = ({ latlng }: LatLngProps) => {
       >
         ・{cityMeibutsu?.specialties.join('・')}
       </p>
-      <p className="text-xs text-gray-500">
-        出典：「位置参照情報ダウンロードサービス」（国土交通省）を加工して作成
-      </p>
     </div>
   );
 };
