@@ -96,6 +96,9 @@ const App = () => {
           onSearchTextChange={(value) => setSearch(search?.value)}
         /> */}
         {memo && <p className="text-pink-500">{memo}</p>}
+        <p className="text-xs text-gray-500">
+          出典：「位置参照情報ダウンロードサービス」（国土交通省）を加工して作成
+        </p>
       </div>
       <div className="w-1/3 px-2 gap-2 flex-col flex">
         <Meibutsu latlng={latlng} />
